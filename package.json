@@ -1,0 +1,20 @@
+{
+  "name": "claude-token-saver",
+  "version": "1.0.0",
+  "description": "Terminal formatting helpers for Claude Token Saver CLI",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx/esm src/utils/display.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.5.2",
+    "chalk": "^5.6.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
